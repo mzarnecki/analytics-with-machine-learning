@@ -473,10 +473,6 @@ asteroid_model, asteroid_model_source = (
 )
 
 st.title("Interaktywne demo analiz ML")
-st.caption(
-    "Połączenie danych, modeli, wizualizacji i interakcji "
-    "użytkownika w prostej aplikacji PoC."
-)
 
 with st.sidebar:
     st.header("Źródła danych")
