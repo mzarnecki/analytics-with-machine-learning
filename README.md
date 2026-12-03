@@ -8,9 +8,13 @@ The notebooks are available in **English and Polish**. Both language versions us
 
 | # | Workflow | English | Polish | Topics |
 |---|---|---|---|---|
-| 1 | Online Retail customer analysis | [Open notebook](notebooks/en/01_online_retail_ml_analysis.ipynb) | [Otwórz notebook](notebooks/pl/01_online_retail_ml_analysis.ipynb) | Polars, data quality, RFM features, K-Means, DBSCAN, PCA, anomaly heuristics |
-| 2 | NASA Asteroids ML pipeline | [Open notebook](notebooks/en/02_nasa_asteroids_ml_pipeline.ipynb) | [Otwórz notebook](notebooks/pl/02_nasa_asteroids_ml_pipeline.ipynb) | missing data, SimpleImputer, KNNImputer, scaling, anomaly detection, classification |
-| 3 | Product text and consumer complaints | [Open notebook](notebooks/en/03_consumer_complaints_nlp.ipynb) | [Otwórz notebook](notebooks/pl/03_consumer_complaints_nlp.ipynb) | TF-IDF, NMF, embeddings, semantic search, clustering, BERTopic, LLM summaries |
+| 1 | Online Retail customer analysis | [Open notebook](notebooks/en/01_online_retail_ml_analysis.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzarnecki/analytics-with-machine-learning/blob/main/notebooks/en/01_online_retail_ml_analysis.ipynb) | [Otwórz notebook](notebooks/pl/01_online_retail_ml_analysis.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzarnecki/analytics-with-machine-learning/blob/main/notebooks/pl/01_online_retail_ml_analysis.ipynb) | Polars, data quality, RFM features, K-Means, DBSCAN, PCA, anomaly heuristics |
+| 2 | NASA Asteroids ML pipeline | [Open notebook](notebooks/en/02_nasa_asteroids_ml_pipeline.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzarnecki/analytics-with-machine-learning/blob/main/notebooks/en/02_nasa_asteroids_ml_pipeline.ipynb) | [Otwórz notebook](notebooks/pl/02_nasa_asteroids_ml_pipeline.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzarnecki/analytics-with-machine-learning/blob/main/notebooks/pl/02_nasa_asteroids_ml_pipeline.ipynb) | missing data, SimpleImputer, KNNImputer, scaling, anomaly detection, classification |
+| 3 | Product text and consumer complaints | [Open notebook](notebooks/en/03_consumer_complaints_nlp.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzarnecki/analytics-with-machine-learning/blob/main/notebooks/en/03_consumer_complaints_nlp.ipynb) | [Otwórz notebook](notebooks/pl/03_consumer_complaints_nlp.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzarnecki/analytics-with-machine-learning/blob/main/notebooks/pl/03_consumer_complaints_nlp.ipynb) | TF-IDF, NMF, embeddings, semantic search, clustering, BERTopic, LLM summaries |
+
+## Google Colab
+
+Every notebook has an **Open in Colab** button. In Colab its first cell clones the repository, downloads the datasets from Kaggle (`kagglehub`) and installs missing libraries, so *Runtime → Run all* is enough.
 
 ## Quick start
 
